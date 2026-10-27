@@ -1,13 +1,4 @@
-/*
-  The phone (mWeb) header. Same look and input as `<site-header-desktop>`,
-  and the same `resolveSiteHeader()` and `wireSiteMenu()`, but the links live
-  only in the menu: there is no row of links in the bar, so no resize check
-  to take them back out, and the browser gets less HTML and less script. The
-  menu button shows at every width, so a phone in landscape keeps it.
-
-  The app picks this one per request when the User-Agent is a phone.
-*/
-import "../styles/site-header.css"
+import "../styles/site-header-mobile.css"
 import Logo from "./logo.marko"
 import { resolveSiteHeader } from "../utils/site-header.js"
 import { wireSiteMenu } from "../scripts/site-header-menu.js"
